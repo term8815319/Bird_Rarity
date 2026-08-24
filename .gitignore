@@ -1,0 +1,51 @@
+.venv/
+venv/
+env/
+ENV/
+
+ca_rarity.csv
+ebd_US-CA_202507_202607_smp_relJun-2026.txt
+ebd_US-CA_202507_202607_smp_relJun-2026_sampling.txt
+out
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 测试与类型检查缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 脚本运行时的临时目录（make_reel.py --keep-temp 会留下 reel_xxxx）
+reel_*/
+tmp/
+temp/
+*.tmp
+
+# 渲染输出（示例成片见 samples/，排除日常跑测试产生的）
+*.log
+
+# 编辑器与系统
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 密钥与本地配置（API key）
+.env
+.env.*
+*.key
+secrets.json
+config.local.*
